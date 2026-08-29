@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Thobile Sikakane</h1>
-<h3 align="center">A passionate Data Scientist in training and final year BSc Math and Physics student at the University of South Africa.</h3>
+<h3 align="center">A passionate Data Scientist in training with a BSc Math and Physics background at the University of South Africa.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=thobilesikakane24&label=Profile%20views&color=0e75b6&style=flat" alt="thobilesikakane24" /> </p>
 
