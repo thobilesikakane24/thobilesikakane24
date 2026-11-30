@@ -14,10 +14,9 @@ I bridge mathematical modelling and statistical analysis with modern data engine
 - **Customer Behaviour Analysis:** SQL (CTEs, Window Functions) & Power BI dashboard driving retention insights.
 - **Retail Sales EDA:** Exploratory data analysis uncovering regional revenue and seasonality trends.
 
+
 ### 📫 Connect with Me
-- **LinkedIn:** [[://linkedin.com](https://www.://linkedin.com/)](https://www.linkedin.com/in/thobile-sikakane/)
+- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
 - **Email:** [thobilesikakane24@gmail.com](mailto:thobilesikakane24@gmail.com)
 
-  
-
-![Top Languages](https://vercel.app))
+![Top Languages](https://vercel.app)
