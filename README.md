@@ -15,6 +15,7 @@ I bridge mathematical modelling and statistical analysis with modern data engine
 - **Retail Sales EDA:** Exploratory data analysis uncovering regional revenue and seasonality trends.
 
 ### 📫 Connect with Me
-- **LinkedIn:** (https://www.linkedin.com/in/thobile-sikakane/)
+- **LinkedIn:**([https://www.://linkedin.com](https://www.linkedin.com/in/thobile-sikakane/))
 - **Email:** [thobilesikakane24@gmail.com](mailto:thobilesikakane24@gmail.com)
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=thobilesikakane24&show_icons=true&locale=en&layout=compact" alt="thobilesikakane24" /></p>
+
+![thobilesikakane24](https://vercel.app)
